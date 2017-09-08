@@ -12,3 +12,6 @@
 
 # Examples
 [Examples](https://github.com/Moose2Model/Moose2Model/wiki/Examples)
+
+# How to contribute
+[How to contribute](https://github.com/Moose2Model/Moose2Model/wiki/How-to-contribute)
