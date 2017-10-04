@@ -26,3 +26,10 @@ Execute the Pharo.exe in the extracted folder. Make a left mouseclick into the P
         load.
 
 Select the complete coding with the mouse. This is mandatory because the Playground will execute only the marked part of the coding. Make a click with the right mouse button and select Do It. 
+
+# Enable links to ABAP Eclipse
+
+To use links to external application, OSProcess needs to be installed. You may install it using:
+
+    Gofer new squeaksource: 
+        'OSProcess'; package: 'OSProcess'; load.
