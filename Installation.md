@@ -2,7 +2,7 @@ See [YouTube video on how to install this application](https://youtu.be/r75Xnhwi
 
 # By downloading an Image for Windows
 
-Load the  [Moose2Model Windows Image v1.0.1](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v1.0.1.zip) and run Pharo.exe after downloading. For Apple and Linux load the [Moose2Model Image and changes v1.0.1](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v1.0.1_Image_Changes.zip) and add them to a virtual machine for Pharo 5 downloaded from http://pharo.org/download. You may have to add the PharoV50.sources if a warning is raised while starting the machine.
+Load the  [Moose2Model Windows Image v1.1.0](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v1.1.0.zip) and run Pharo.exe after downloading. For Apple and Linux load the [Moose2Model Image and changes v1.1.0](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v1.1.0_Image_Changes.zip) and add them to a virtual machine for Pharo 5 downloaded from http://pharo.org/download. You may have to add the PharoV50.sources if a warning is raised while starting the machine.
 
 Previous Image:  [Moose2Model Windows Image v0.4.5](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v0.4.5.zip). Image and Changes (For Apple and Linux: [Moose2Model Image and changes v0.4.5](http://www.poaceae.de/RWDiagram/Images/Windows/Moose2Model_v0.4.5_Image_Changes.zip)
 
