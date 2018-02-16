@@ -5,6 +5,8 @@
 
 [First steps](https://github.com/Moose2Model/Moose2Model/wiki/First-steps)
 
+[Get updates](https://github.com/Moose2Model/Moose2Model/wiki/Get-updates)
+
 # How to use
 [How to use](https://github.com/Moose2Model/Moose2Model/wiki/How-to-work-with)
 
