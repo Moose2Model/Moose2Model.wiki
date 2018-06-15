@@ -33,3 +33,7 @@ To use links to external application, OSProcess needs to be installed. You may i
 
     Gofer new squeaksource: 
         'OSProcess'; package: 'OSProcess'; load.
+
+# Check for updates
+
+Follow [Get-updates](https://github.com/Moose2Model/Moose2Model/wiki/Get-updates) to see whether there are code improvements you want to install
