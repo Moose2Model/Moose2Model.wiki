@@ -27,7 +27,7 @@ Execute the Pharo.exe in the extracted folder. Make a left mouseclick into the P
         version: #stable ;
         load.
 
-To get the development version use;
+To get the development version use:
 
     Metacello new
         smalltalkhubUser: 'RainerWinkler' project: 'RW-Moose-Diagram';
