@@ -14,15 +14,25 @@ Go to [Moose Analysis Installation](http://www.moosetechnology.org/#install) and
 
 ## By using the Pharo Launcher
 
-Install the Pharo Launcher from https://ci.inria.fr/pharo/view/Launcher/job/Launcher/ When the installation is done, choose a Moose 6.0 image.
+Install the Pharo Launcher from http://pharo.org/download
+When the installation is done, choose a Moose 6.1 image. You find it under "Deprecated distributions".
 
 ## Add the logic for Moose2Model
 
 Execute the Pharo.exe in the extracted folder. Make a left mouseclick into the Pharo desktop and select Playground. Paste the following code into the Playground:
 
-    Gofer new
+    Metacello new
         smalltalkhubUser: 'RainerWinkler' project: 'RW-Moose-Diagram';
-        package: 'RWMooseDiagram';
+        configuration: 'Moose2Model';
+        version: #stable ;
+        load.
+
+To get the development version use;
+
+    Metacello new
+        smalltalkhubUser: 'RainerWinkler' project: 'RW-Moose-Diagram';
+        configuration: 'Moose2Model';
+        version: #development ;
         load.
 
 Select the complete coding with the mouse. This is mandatory because the Playground will execute only the marked part of the coding. Make a click with the right mouse button and select Do It. 
