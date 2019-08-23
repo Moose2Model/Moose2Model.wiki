@@ -8,9 +8,10 @@ Previous Image:  [Moose2Model Windows Image v1.1.0](http://www.poaceae.de/RWDiag
 
 # By installing Pharo, Moose and Moose2Model
 
-## Download Moose 6
+## Download Moose 6.1 or 6.0
 
-Go to [Moose Analysis Installation](http://www.moosetechnology.org/#install) and download an image for Moose 6.0. Extract the zip file, no installer is needed.
+Go to [Moose Analysis Installation](http://www.moosetechnology.org/#install) and download an image for Moose 6.1. Extract the zip file, no installer is needed.
+Moose 6.0 is based on Pharo 5.0, Moose 6.1 is based on Pharo 7.0.
 
 ## By using the Pharo Launcher
 
