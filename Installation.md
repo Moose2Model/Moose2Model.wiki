@@ -3,6 +3,7 @@ See [YouTube video on how to install this application](https://youtu.be/r75Xnhwi
 # By installing Pharo, Moose and Moose2Model
 
 ## Download Moose 7.0
+Use Moose 6.1 or 6.0 when you want to display Smalltalk Models, see issue #91.
 Go to [Moose Analysis Installation](http://www.moosetechnology.org/#install) and download an image for Moose 7.0. Extract the zip file, no installer is needed.
 Moose 7.0 is based on Pharo 7.0.
 
@@ -10,7 +11,8 @@ Moose 7.0 is based on Pharo 7.0.
 ## By using the Pharo Launcher
 
 Install the Pharo Launcher from http://pharo.org/download
-When the installation is done, choose a Moose 7.0 image. You find it under "Deprecated distributions".
+When the installation is done, choose a Moose 7.0 image.
+Use Moose 6.1 or 6.0 when you want to display Smalltalk Models, see issue #91.
 
 ## Add the logic for Moose2Model
 
