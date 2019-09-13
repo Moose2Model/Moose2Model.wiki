@@ -24,7 +24,7 @@ Execute the Pharo.exe in the extracted folder. Make a left mouseclick into the P
         version: #stable ;
         load.
 
-To get the development version use:
+To get the development version use (You need it to install for experiments on Moose Suite 8):
 
     Metacello new
         smalltalkhubUser: 'RainerWinkler' project: 'RW-Moose-Diagram';
