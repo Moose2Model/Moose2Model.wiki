@@ -1,7 +1,6 @@
 [Home](https://github.com/Moose2Model/Moose2Model/wiki)
 
-# How to install and get updates
-[Installation](https://github.com/Moose2Model/Moose2Model/wiki/Installation)
+# How to use and get updates
 
 [First steps](https://github.com/Moose2Model/Moose2Model/wiki/First-steps)
 
